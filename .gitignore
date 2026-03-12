@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# ผลการรัน test
+cypress/videos/
+cypress/screenshots/
+
+# Cache
+.cache/
